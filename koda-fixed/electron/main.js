@@ -331,7 +331,7 @@ ipcMain.handle('koda:slash', async (_e, { cmd, arg }) => {
 
       case 'memory': {
         const { createClient } = await import('@supabase/supabase-js')
-        const sb = createClient(process.env.SUPABASE_URL, process.env.SUPABASE_KEY)
+     const sb = createClient(process.env.SUPABASE_URL, process.env.SUPABASE_KEY, { realtime: { enabled: false } })
         let memories
         if (arg) {
           memories = await memory.searchMemories(arg, 15)
