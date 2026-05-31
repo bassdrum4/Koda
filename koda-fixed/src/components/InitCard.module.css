@@ -1,0 +1,79 @@
+.card {
+  margin: 8px 16px 16px 68px;
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  max-width: 480px;
+}
+
+.header {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.logo {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--teal);
+  letter-spacing: 0.08em;
+}
+
+.version {
+  font-size: 11px;
+  color: var(--text-dim);
+}
+
+.gen {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-left: auto;
+}
+
+.stats {
+  display: flex;
+  gap: 20px;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.statValue {
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--text);
+  line-height: 1;
+}
+
+.statLabel {
+  font-size: 10px;
+  color: var(--text-dim);
+  letter-spacing: 0.04em;
+}
+
+.insights {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+
+.insightsHeader {
+  font-size: 11px;
+  color: var(--yellow);
+  font-weight: 500;
+  margin-bottom: 8px;
+  letter-spacing: 0.04em;
+}
+
+.insight {
+  font-size: 12px;
+  color: rgba(245, 230, 66, 0.7);
+  line-height: 1.5;
+  margin-bottom: 4px;
+}

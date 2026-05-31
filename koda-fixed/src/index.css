@@ -1,0 +1,58 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:         #0d0d0d;
+  --bg-surface: #141414;
+  --bg-hover:   #1a1a1a;
+  --bg-input:   #111111;
+  --border:     #222222;
+  --border-mid: #2a2a2a;
+
+  --text:       #e8e8e8;
+  --text-dim:   #666666;
+  --text-muted: #3a3a3a;
+
+  --teal:       #4ecdc4;
+  --amber:      #f5a623;
+  --yellow:     #f5e642;
+  --green:      #5af078;
+  --red:        #ff5c5c;
+  --purple:     #b388ff;
+  --blue:       #64b5f6;
+
+  --font-mono:  'Geist Mono', 'SF Mono', 'Fira Code', monospace;
+  --font-sans:  'Geist', system-ui, sans-serif;
+
+  --radius:     4px;
+  --radius-md:  6px;
+
+  --titlebar-height: 40px;
+  --sidebar-width:   220px;
+}
+
+html, body, #root {
+  height: 100%;
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border-mid); border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: #444; }
+
+/* Selection */
+::selection { background: rgba(78, 205, 196, 0.2); color: var(--teal); }
+
+/* Utilities */
+.sr-only {
+  position: absolute; width: 1px; height: 1px;
+  padding: 0; margin: -1px; overflow: hidden;
+  clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+}

@@ -1,0 +1,41 @@
+.line {
+  display: grid;
+  grid-template-columns: 52px 1fr;
+  gap: 0;
+  padding: 1px 0;
+  font-size: 11px;
+  opacity: 0.65;
+}
+
+.line:hover { opacity: 1; }
+
+.prefix {
+  text-align: right;
+  padding-right: 10px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--text-dim);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.text {
+  color: var(--text-dim);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding-right: 16px;
+}
+
+/* Color variants for prefix */
+.green .prefix  { color: var(--green);  }
+.purple .prefix { color: var(--purple); }
+.blue .prefix   { color: var(--blue);   }
+.amber .prefix  { color: var(--amber);  }
+.red .prefix    { color: var(--red);    }
+.dim .prefix    { color: var(--text-muted); }
+
+/* Text tint for remembered */
+.green .text   { color: rgba(90, 240, 120, 0.5); }
+.purple .text  { color: rgba(179, 136, 255, 0.5); }
